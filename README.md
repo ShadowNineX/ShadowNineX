@@ -109,13 +109,13 @@ The three public projects with the most recent pushes.
 
 <!-- WORKBENCH:START -->
 
-**[Fletcher](https://github.com/ShadowNineX/Fletcher)**  
-<sub>Last push: 2026-11-26 · JavaScript</sub>
-
 **[website](https://github.com/ShadowNineX/website)**  
-<sub>Last push: 2026-11-25 · Astro</sub>
+<sub>Last push: 2026-11-29 · Astro</sub>
 
 A quiet Astro site for ShadowNine's projects, notes, and cozy web experiments.
+
+**[Fletcher](https://github.com/ShadowNineX/Fletcher)**  
+<sub>Last push: 2026-11-26 · JavaScript</sub>
 
 **[vscode-eta](https://github.com/ShadowNineX/vscode-eta)**  
 <sub>Last push: 2026-11-04 · TypeScript</sub>
