@@ -109,18 +109,20 @@ The three public projects with the most recent pushes.
 
 <!-- WORKBENCH:START -->
 
+**[Molly](https://github.com/ShadowNineX/Molly)**  
+<sub>Last push: 2026-12-12 · C\#</sub>
+
+A Windows mod manager for Deep Rock Galactic on Steam with mod.io browsing, mod profiles, and PAK/ZIP imports.
+
+**[MCP-UAsset-Toolkit](https://github.com/ShadowNineX/MCP-UAsset-Toolkit)**  
+<sub>Last push: 2026-12-12 · C\#</sub>
+
+Automate UE reverse engineering using UAsset API and CUE4Parse
+
 **[website](https://github.com/ShadowNineX/website)**  
 <sub>Last push: 2026-12-10 · CSS</sub>
 
 A quiet Astro site for ShadowNine's projects, notes, and cozy web experiments.
-
-**[Fletcher](https://github.com/ShadowNineX/Fletcher)**  
-<sub>Last push: 2026-11-26 · JavaScript</sub>
-
-**[vscode-eta](https://github.com/ShadowNineX/vscode-eta)**  
-<sub>Last push: 2026-11-04 · TypeScript</sub>
-
-VS Code language support for Eta templates with syntax highlighting, snippets, diagnostics, completions, hover docs, and TypeScript-powered template intelligence.
 
 <sub>From my public repositories · refreshed daily · ordered by last push</sub>
 
