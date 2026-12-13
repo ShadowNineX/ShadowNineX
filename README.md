@@ -109,20 +109,20 @@ The three public projects with the most recent pushes.
 
 <!-- WORKBENCH:START -->
 
+**[wallpaper-engine](https://github.com/ShadowNineX/wallpaper-engine)**  
+<sub>Last push: 2026-12-13 · TypeScript</sub>
+
+TypeScript types, Vite plugin, and runtime helpers for building Wallpaper Engine web wallpapers
+
+**[RunwayMusic](https://github.com/ShadowNineX/RunwayMusic)**  
+<sub>Last push: 2026-12-12 · Rust</sub>
+
+UE4SS mod for Neodash: lights, dome, eye boss, car and visualizer react to system audio in real time.
+
 **[Molly](https://github.com/ShadowNineX/Molly)**  
 <sub>Last push: 2026-12-12 · C\#</sub>
 
 A Windows mod manager for Deep Rock Galactic on Steam with mod.io browsing, mod profiles, and PAK/ZIP imports.
-
-**[MCP-UAsset-Toolkit](https://github.com/ShadowNineX/MCP-UAsset-Toolkit)**  
-<sub>Last push: 2026-12-12 · C\#</sub>
-
-Automate UE reverse engineering using UAsset API and CUE4Parse
-
-**[website](https://github.com/ShadowNineX/website)**  
-<sub>Last push: 2026-12-10 · CSS</sub>
-
-A quiet Astro site for ShadowNine's projects, notes, and cozy web experiments.
 
 <sub>From my public repositories · refreshed daily · ordered by last push</sub>
 
