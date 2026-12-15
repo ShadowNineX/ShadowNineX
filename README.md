@@ -109,6 +109,11 @@ The three public projects with the most recent pushes.
 
 <!-- WORKBENCH:START -->
 
+**[Mintley](https://github.com/ShadowNineX/Mintley)**  
+<sub>Last push: 2026-12-14 · Rust</sub>
+
+A Rust operating system and simulator for the TRMNL X
+
 **[website](https://github.com/ShadowNineX/website)**  
 <sub>Last push: 2026-12-13 · CSS</sub>
 
@@ -118,11 +123,6 @@ A quiet Astro site for ShadowNine's projects, notes, and cozy web experiments.
 <sub>Last push: 2026-12-13 · TypeScript</sub>
 
 TypeScript types, Vite plugin, and runtime helpers for building Wallpaper Engine web wallpapers
-
-**[MCP-UAsset-Toolkit](https://github.com/ShadowNineX/MCP-UAsset-Toolkit)**  
-<sub>Last push: 2026-12-13 · C\#</sub>
-
-Automate UE reverse engineering using UAsset API and CUE4Parse
 
 <sub>From my public repositories · refreshed daily · ordered by last push</sub>
 
