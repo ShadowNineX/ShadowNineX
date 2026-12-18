@@ -109,6 +109,11 @@ The three public projects with the most recent pushes.
 
 <!-- WORKBENCH:START -->
 
+**[Sharpite](https://github.com/ShadowNineX/Sharpite)**  
+<sub>Last push: 2026-12-18 · C\#</sub>
+
+A .NET 11 desktop framework for C\#, HTML, Vite and interactive Razor using system webviews.
+
 **[Mintley](https://github.com/ShadowNineX/Mintley)**  
 <sub>Last push: 2026-12-14 · Rust</sub>
 
@@ -118,11 +123,6 @@ A Rust operating system and simulator for the TRMNL X
 <sub>Last push: 2026-12-13 · CSS</sub>
 
 A quiet Astro site for ShadowNine's projects, notes, and cozy web experiments.
-
-**[wallpaper-engine](https://github.com/ShadowNineX/wallpaper-engine)**  
-<sub>Last push: 2026-12-13 · TypeScript</sub>
-
-TypeScript types, Vite plugin, and runtime helpers for building Wallpaper Engine web wallpapers
 
 <sub>From my public repositories · refreshed daily · ordered by last push</sub>
 

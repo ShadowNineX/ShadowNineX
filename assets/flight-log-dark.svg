@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440" role="img" aria-labelledby="title desc">
-  <title id="title">ShadowNine's flight log — 21 public projects</title>
-  <desc id="desc">Primary languages by repository count. TypeScript: 7; C++: 3; C#: 2; CSS: 2; Rust: 2; AngelScript: 1; JavaScript: 1; Kotlin: 1; Python: 1; Vue: 1. Excludes forks, archived or disabled repositories, and the profile repository.</desc>
+  <title id="title">ShadowNine's flight log — 22 public projects</title>
+  <desc id="desc">Primary languages by repository count. TypeScript: 7; C#: 3; C++: 3; CSS: 2; Rust: 2; AngelScript: 1; JavaScript: 1; Kotlin: 1; Python: 1; Vue: 1. Excludes forks, archived or disabled repositories, and the profile repository.</desc>
   <rect width="1000" height="440" rx="22" fill="#211e2b"/>
   <g font-family="Trebuchet MS, Verdana, sans-serif">
     <text x="40" y="57" font-size="30" font-weight="700" fill="#fff5df">The flight log</text>
-    <text x="40" y="168" font-size="86" font-weight="700" fill="#ffc65b">21</text>
+    <text x="40" y="168" font-size="86" font-weight="700" fill="#ffc65b">22</text>
     <text x="40" y="206" font-size="25" fill="#fff5df">public projects</text>
     <g>
       <title>TypeScript: 7 repositories</title>
@@ -14,18 +14,18 @@
       <rect x="370" y="105" width="590.0" height="7" rx="3.5" fill="#ffc65b"/>
     </g>
 <g>
-      <title>C++: 3 repositories</title>
-      <text x="370" y="141" font-size="21" fill="#fff5df">C++</text>
+      <title>C#: 3 repositories</title>
+      <text x="370" y="141" font-size="21" fill="#fff5df">C#</text>
       <text x="960" y="141" text-anchor="end" font-size="20" fill="#d9cbb5">3</text>
       <rect x="370" y="152" width="590" height="7" rx="3.5" fill="#514557"/>
       <rect x="370" y="152" width="252.9" height="7" rx="3.5" fill="#ef9866"/>
     </g>
 <g>
-      <title>C#: 2 repositories</title>
-      <text x="370" y="188" font-size="21" fill="#fff5df">C#</text>
-      <text x="960" y="188" text-anchor="end" font-size="20" fill="#d9cbb5">2</text>
+      <title>C++: 3 repositories</title>
+      <text x="370" y="188" font-size="21" fill="#fff5df">C++</text>
+      <text x="960" y="188" text-anchor="end" font-size="20" fill="#d9cbb5">3</text>
       <rect x="370" y="199" width="590" height="7" rx="3.5" fill="#514557"/>
-      <rect x="370" y="199" width="168.6" height="7" rx="3.5" fill="#a8ccbd"/>
+      <rect x="370" y="199" width="252.9" height="7" rx="3.5" fill="#a8ccbd"/>
     </g>
 <g>
       <title>CSS: 2 repositories</title>
