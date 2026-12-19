@@ -109,6 +109,11 @@ The three public projects with the most recent pushes.
 
 <!-- WORKBENCH:START -->
 
+**[Molly](https://github.com/ShadowNineX/Molly)**  
+<sub>Last push: 2026-12-18 · C\#</sub>
+
+A Windows mod manager for Deep Rock Galactic on Steam with mod.io browsing, mod profiles, and PAK/ZIP imports.
+
 **[Sharpite](https://github.com/ShadowNineX/Sharpite)**  
 <sub>Last push: 2026-12-18 · C\#</sub>
 
@@ -118,11 +123,6 @@ A .NET 11 desktop framework for C\#, HTML, Vite and interactive Razor using syst
 <sub>Last push: 2026-12-14 · Rust</sub>
 
 A Rust operating system and simulator for the TRMNL X
-
-**[website](https://github.com/ShadowNineX/website)**  
-<sub>Last push: 2026-12-13 · CSS</sub>
-
-A quiet Astro site for ShadowNine's projects, notes, and cozy web experiments.
 
 <sub>From my public repositories · refreshed daily · ordered by last push</sub>
 
