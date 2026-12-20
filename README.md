@@ -93,6 +93,11 @@ The three public projects with the most recent pushes.
 
 <!-- WORKBENCH:START -->
 
+**[Sharpite](https://github.com/ShadowNineX/Sharpite)**  
+<sub>Last push: 2026-12-20 · C\#</sub>
+
+A .NET 11 desktop framework for C\#, HTML, Vite and interactive Razor using system webviews.
+
 **[website](https://github.com/ShadowNineX/website)**  
 <sub>Last push: 2026-12-20 · CSS</sub>
 
@@ -102,11 +107,6 @@ A quiet Astro site for ShadowNine's projects, notes, and cozy web experiments.
 <sub>Last push: 2026-12-18 · C\#</sub>
 
 A Windows mod manager for Deep Rock Galactic on Steam with mod.io browsing, mod profiles, and PAK/ZIP imports.
-
-**[Sharpite](https://github.com/ShadowNineX/Sharpite)**  
-<sub>Last push: 2026-12-18 · C\#</sub>
-
-A .NET 11 desktop framework for C\#, HTML, Vite and interactive Razor using system webviews.
 
 <sub>From my public repositories · refreshed daily · ordered by last push</sub>
 

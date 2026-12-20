@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="480" height="610" viewBox="0 0 480 610" role="img" aria-labelledby="title desc">
   <title id="title">ShadowNine's chaos ledger — 22 public projects</title>
-  <desc id="desc">Primary languages by repository count. TypeScript: 7; C#: 3; C++: 3; CSS: 2; Rust: 2; Other languages: 5. Excludes forks, archived or disabled repositories, and the profile repository.</desc>
+  <desc id="desc">Primary languages by repository count. TypeScript: 7; C#: 3; C++: 3; CSS: 2; Rust: 2; AngelScript: 1; JavaScript: 1; Kotlin: 1; Python: 1; Vue: 1. Excludes forks, archived or disabled repositories, and the profile repository.</desc>
   <rect width="480" height="610" rx="22" fill="#fff0f2"/>
   <g font-family="Trebuchet MS, Verdana, sans-serif">
     <rect x="28" y="30" width="36" height="4" fill="#a8123b"/>
