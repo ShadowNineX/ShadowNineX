@@ -27,7 +27,7 @@ I don't need the credit. I need it to work.
 
 <img src="assets/hello-banner.png" width="1200" alt="ShadowNine — The Ultimate Lifeform builds interfaces." />
 
-<img align="right" width="100" src="assets/shadow-footer.svg" alt="Shadow, red eyes in the dark" />
+<img align="right" width="140" src="assets/shadow-footer.png" alt="Shadow, red eyes in the dark" />
 
 ## Quiet on the outside
 
@@ -201,6 +201,6 @@ Come in, look around, take what's useful.<br />
 
 [**The workshop continues at ShadowNine.dev →**](https://shadownine.dev)
 
-<img width="1200" alt="Shadow, red eyes in the dark" src="assets/shadow-footer.svg" />
+<img width="1200" alt="Shadow, red eyes in the dark" src="assets/shadow-footer.png" />
 
 </div>
