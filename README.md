@@ -2,7 +2,7 @@
 
 <img src="assets/shadownine.png" width="520" alt="ShadowNine banner featuring Tails and the ShadowNine logo" />
 
-# Hey, I'm ShadowNine. 🖤 💛
+# Hey, I'm ♦️🖤 Alex ❤️♦️
 
 ### Big ideas. Twin tails. A workbench full of possibilities.
 
