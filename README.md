@@ -11,7 +11,7 @@ Then I take them apart to see whether they were lying to me.
 
 <p align="center"><a href="https://shadownine.dev"><b>shadownine.dev</b></a> &nbsp; · &nbsp; <a href="#things-that-got-out">♦️ Projects</a> &nbsp; · &nbsp; <a href="#the-radio">❤️ Radio</a> &nbsp; · &nbsp; <a href="https://shadorux.dev/">🦔 Shadorux</a> &nbsp; · &nbsp; <a href="https://github.com/Shadorux">🖤 GitHub</a></p>
 
-**🖤 Shadow fan · ♦️ Builder · 🌹 Nine at heart**
+**🖤 Shadow · ♦️ Builder · 🌹 The Ultimate Lifeform**
 
 </div>
 
