@@ -49,11 +49,14 @@ export function renderFlightLog(summary, { dark = false, compact = false } = {})
   <desc id="desc">Primary languages by repository count. ${xml(breakdown)}. Excludes forks, archived or disabled repositories, and the profile repository.</desc>
   <rect width="${width}" height="${height}" rx="22" fill="${palette.bg}"/>
   <g font-family="Trebuchet MS, Verdana, sans-serif">
-    <text x="${compact ? 28 : 40}" y="${compact ? 52 : 57}" font-size="${compact ? 29 : 30}" font-weight="700" fill="${palette.ink}">The flight log</text>
-    <text x="${compact ? 28 : 40}" y="${compact ? 123 : 168}" font-size="${compact ? 58 : 86}" font-weight="700" fill="${palette.honey}">${summary.total}</text>
-    <text x="${compact ? 115 : 40}" y="${compact ? 119 : 206}" font-size="${compact ? 22 : 25}" fill="${palette.ink}">public projects</text>
+    <rect x="${compact ? 28 : 40}" y="${compact ? 30 : 34}" width="${compact ? 36 : 40}" height="4" fill="${palette.honey}"/>
+    <text x="${compact ? 28 : 40}" y="${compact ? 60 : 64}" font-size="26" font-weight="700" letter-spacing="4" fill="${palette.ink}">THE FLIGHT LOG</text>
+    <line x1="${compact ? 28 : 40}" y1="${compact ? 74 : 78}" x2="${compact ? 452 : 330}" y2="${compact ? 74 : 78}" stroke="${palette.line}" stroke-width="1"/>
+    <text x="${compact ? 28 : 40}" y="${compact ? 131 : 176}" font-size="${compact ? 58 : 86}" font-weight="700" fill="${palette.honey}">${summary.total}</text>
+    <text x="${compact ? 115 : 40}" y="${compact ? 127 : 212}" font-size="${compact ? 22 : 25}" fill="${palette.ink}">public projects</text>
     ${languageRows}
-    <text x="${compact ? 28 : 40}" y="${height - 29}" font-size="${compact ? 16 : 18}" fill="${palette.muted}">Primary languages · public originals only</text>
+    <text x="${compact ? 28 : 40}" y="${height - 29}" font-size="${compact ? 14 : 15}" letter-spacing="1" fill="${palette.muted}">PRIMARY LANGUAGES · ORIGINALS ONLY</text>
+    ${compact ? '' : `<text x="${width - 40}" y="${height - 29}" text-anchor="end" font-size="15" letter-spacing="2" fill="${palette.honey}" fill-opacity=".75">SHADOWNINE</text>`}
   </g>
 </svg>
 `;

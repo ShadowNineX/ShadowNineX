@@ -1,11 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440" role="img" aria-labelledby="title desc">
   <title id="title">ShadowNine's flight log — 22 public projects</title>
-  <desc id="desc">Primary languages by repository count. TypeScript: 7; C#: 3; C++: 3; CSS: 2; Rust: 2; AngelScript: 1; JavaScript: 1; Kotlin: 1; Python: 1; Vue: 1. Excludes forks, archived or disabled repositories, and the profile repository.</desc>
+  <desc id="desc">Primary languages by repository count. TypeScript: 7; C#: 3; C++: 3; CSS: 2; Rust: 2; Other languages: 5. Excludes forks, archived or disabled repositories, and the profile repository.</desc>
   <rect width="1000" height="440" rx="22" fill="#fff0f2"/>
   <g font-family="Trebuchet MS, Verdana, sans-serif">
-    <text x="40" y="57" font-size="30" font-weight="700" fill="#2a1118">The flight log</text>
-    <text x="40" y="168" font-size="86" font-weight="700" fill="#a8123b">22</text>
-    <text x="40" y="206" font-size="25" fill="#2a1118">public projects</text>
+    <rect x="40" y="34" width="40" height="4" fill="#a8123b"/>
+    <text x="40" y="64" font-size="26" font-weight="700" letter-spacing="4" fill="#2a1118">THE FLIGHT LOG</text>
+    <line x1="40" y1="78" x2="330" y2="78" stroke="#e6c6cd" stroke-width="1"/>
+    <text x="40" y="176" font-size="86" font-weight="700" fill="#a8123b">22</text>
+    <text x="40" y="212" font-size="25" fill="#2a1118">public projects</text>
     <g>
       <title>TypeScript: 7 repositories</title>
       <text x="370" y="94" font-size="21" fill="#2a1118">TypeScript</text>
@@ -48,6 +50,7 @@
       <rect x="370" y="340" width="590" height="7" rx="3.5" fill="#e6c6cd"/>
       <rect x="370" y="340" width="421.4" height="7" rx="3.5" fill="#5a6474"/>
     </g>
-    <text x="40" y="411" font-size="18" fill="#7a4a55">Primary languages · public originals only</text>
+    <text x="40" y="411" font-size="15" letter-spacing="1" fill="#7a4a55">PRIMARY LANGUAGES · ORIGINALS ONLY</text>
+    <text x="960" y="411" text-anchor="end" font-size="15" letter-spacing="2" fill="#a8123b" fill-opacity=".75">SHADOWNINE</text>
   </g>
 </svg>

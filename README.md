@@ -34,8 +34,8 @@ I don't need the credit. I need it to work. 🖤
 
 ## 🖤 Quiet on the outside
 
-Tails taught me to take things apart and enjoy the mess.<br />
-Shadow is what's left after: fewer words, sharper edges, nothing shipped that falls apart under load. 🦔
+I take things apart. I enjoy the mess, then I make it hold.<br />
+Fewer words, sharper edges, nothing shipped that falls apart under load. 🦔
 
 It might be tools for Unreal assets, a music integration, or a web server running inside Portal 2. I like useful things with a little personality, and experiments that make me think **“Okay, wait... what if?”** 🌹
 
@@ -159,12 +159,12 @@ Late-night tinkering needs a soundtrack. Headphones on, world down. 🌹
 
 <div align="center">
 
-## 🦔 A fox. A hedgehog. One room.
+## 🦔 Two hedgehogs. One room.
 
-<img src="assets/shadownine_shadorux.png" width="760" alt="ShadowNine and Shadorux: Tails and Shadow, brothers" />
+<img src="assets/shadownine_shadorux.png" width="760" alt="ShadowNine and Shadorux, brothers" />
 
 **🖤 Some things are better with two.**<br />
-My Tails energy, his Shadow edge. Between us, the machines survive.
+Two hedgehogs, one room, zero apologies. Between us, the machines survive.
 
 [**Visit Shadorux's GitHub**](https://github.com/Shadorux) &nbsp; · &nbsp; [Shadorux.dev](https://shadorux.dev/)
 
@@ -186,7 +186,7 @@ Even the big ideas start with one small thing that works.
 
 ### Combustible wisdom
 
-> *When life gives you lemons, don’t make lemonade. Make life take the lemons back! Get mad! I don’t want your damn lemons, what the hell am I supposed to do with these? Demand to see life’s manager! Make life rue the day it thought it could give Tails! Do you know who I am? I’m the man who’s gonna burn your house down! With the lemons! I’m gonna get my engineers to invent a combustible lemon that burns your house down!*
+> *When life gives you lemons, don’t make lemonade. Make life take the lemons back! Get mad! I don’t want your damn lemons, what the hell am I supposed to do with these? Demand to see life’s manager! Make life rue the day it thought it could give Shadow! Do you know who I am? I’m the man who’s gonna burn your house down! With the lemons! I’m gonna get my engineers to invent a combustible lemon that burns your house down!*
 
 </details>
 
