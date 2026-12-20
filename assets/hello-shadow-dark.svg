@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">ShadowNine — a workshop after dark.</title>
+  <desc id="desc">A red and black banner with twin orbiting trails and the name ShadowNine.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0e0a0f"/><stop offset="1" stop-color="#1b0609"/></linearGradient>
+    <radialGradient id="gl" cx=".5" cy="1.05" r=".8"><stop offset="0" stop-color="#e11d48" stop-opacity=".4"/><stop offset="1" stop-color="#e11d48" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="360" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="22" fill="url(#gl)"/>
+  <g fill="none" stroke-linecap="round">
+    <ellipse cx="930" cy="200" rx="150" ry="92" transform="rotate(-35 930 200)" stroke="#e11d48" stroke-opacity=".22"/>
+    <ellipse cx="930" cy="200" rx="150" ry="92" transform="rotate(35 930 200)" stroke="#e11d48" stroke-opacity=".22"/>
+    <path d="M790 250C880 268 1080 190 1040 112C1010 52 900 96 915 170C928 232 1020 260 1090 220" stroke="#e11d48" stroke-width="16" stroke-opacity=".7"/>
+    <path d="M800 282C886 300 1090 214 1060 138C1040 92 950 116 958 168" stroke="#e11d48" stroke-width="9" stroke-opacity=".45"/>
+  </g>
+  <text x="60" y="150" font-family="Trebuchet MS, Verdana, sans-serif" font-weight="700" font-size="78" letter-spacing="8" fill="#f6e9ec">SHADOWNINE</text>
+  <text x="64" y="200" font-family="Trebuchet MS, Verdana, sans-serif" font-size="24" letter-spacing="4" fill="#e11d48">A WORKSHOP AFTER DARK</text>
+  <text x="64" y="252" font-family="Trebuchet MS, Verdana, sans-serif" font-size="20" letter-spacing="1" fill="#f6e9ec" fill-opacity=".78">Tools, experiments, and things that refuse to stay broken.</text>
+  <rect x="64" y="278" width="220" height="3" fill="#e11d48"/>
+</svg>

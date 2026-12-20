@@ -1,67 +1,53 @@
 <div align="center">
 
-<img src="assets/shadownine.png" width="520" alt="ShadowNine banner featuring Tails and the ShadowNine logo" />
+<img src="assets/shadownine-shadow.svg" width="760" alt="ShadowNine — black and red banner" />
 
-# Hey, I'm ♦️🖤 Alex ❤️♦️
+# ♦️🖤 SHADOWNINE ❤️♦️
 
-### Big ideas. Twin tails. A workbench full of possibilities.
+### The Ultimate Lifeform, web edition.
 
-I build developer tools, game experiments, and little corners of the web.<br />
-Usually several at once. Usually with music. Always room for one more idea.
+I build developer tools, game experiments, and small corners of the web.<br />
+Then I take them apart to see whether they were lying to me.
 
-<p align="center"><a href="https://shadownine.dev"><b>My little website</b></a> &nbsp; · &nbsp; <a href="#inventions-with-a-little-fox-energy">Explore my projects</a> &nbsp; · &nbsp; <a href="#the-workshop-radio">Listen along</a> &nbsp; · &nbsp; <a href="https://shadorux.dev/">My friend Shadorux</a> &nbsp; · &nbsp; <a href="https://github.com/Shadorux">GitHub</a></p>
+<p align="center"><a href="https://shadownine.dev"><b>shadownine.dev</b></a> &nbsp; · &nbsp; <a href="#things-that-got-out">Projects</a> &nbsp; · &nbsp; <a href="#the-radio">Radio</a> &nbsp; · &nbsp; <a href="https://shadorux.dev/">Shadorux</a> &nbsp; · &nbsp; <a href="https://github.com/Shadorux">GitHub</a></p>
 
-**Tails fan · Curious builder · Friend-shaped fox energy**
+**Shadow fan · Builder · Nine at heart**
 
 </div>
 
 <div align="center">
 
-It's time to face your fear<br />
-'Cause when your time has come and gone<br />
-I'll be the one to carry on (Carry on)<br />
-And you can throw me to the wolves (Throw me to the wolves)<br />
-'Cause I am undefeatable<br />
-I'm hanging on to the other side<br />
-I won't give up 'til the end of me<br />
-I'm what you get when the stars collide<br />
-Now face it, you're just an enemy
-
-Welcome to the mind of a different kind<br />
-We've been growing slowly<br />
-Think I'm on eleven, but I'm on a nine<br />
-Guess you don't really know me<br />
-Running from the past is a losing game<br />
-It never brings you glory<br />
-Been down this road before<br />
-Already know this story
+Beneath the neon, the lights are cold.<br />
+Speed is a given. Control is the point.<br />
+I don't need the credit. I need it to work.
 
 </div>
 
 ---
 
 <picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/hello-dark-compact.svg" />
-  <source media="(max-width: 600px)" srcset="assets/hello-light-compact.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hello-dark.svg" />
-  <img src="assets/hello-light.svg" width="1200" alt="ShadowNine — a little workshop for good ideas. A fox, a lantern, and two warm trails." />
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/hello-shadow-dark.svg" />
+  <source media="(max-width: 600px)" srcset="assets/hello-shadow-light.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hello-shadow-dark.svg" />
+  <img src="assets/hello-shadow-light.svg" width="1200" alt="ShadowNine — a workshop after dark, red trails on black." />
 </picture>
 
-<img align="right" width="100" src="https://github.com/user-attachments/assets/7f73ae7e-f638-4474-822a-86d09232ce1a" alt="Tails leaning in to say hello" />
+<img align="right" width="100" src="assets/shadow-footer.svg" alt="Shadow, red eyes in the dark" />
 
-## Curiosity is the engine
+## Quiet on the outside
 
-The Tails part? Figuring out how something works, getting excited about what it *could* do, and building the slightly ridiculous idea anyway.
+The Tails part taught me to take things apart and enjoy the mess.<br />
+The Shadow part is what's left after: fewer words, sharper edges, nothing shipped that falls apart under load.
 
-That might mean tools for Unreal assets, a music integration, or a web server running inside Portal 2. I like useful things with a little personality, and experiments that make me go, **“Okay, wait... what if?”**
+It might be tools for Unreal assets, a music integration, or a web server running inside Portal 2. I like useful things with a little personality, and experiments that make me think **“Okay, wait... what if?”**
 
-Pull up a chair. The workshop is colorful, kind, and probably has three projects in pieces. :]
+Come in. The workshop is quiet, it runs late, and there are at least three projects in pieces.
 
 <br clear="both" />
 
-## Inventions with a little fox energy
+## Things that got out
 
-A few things that made it off the sketchpad.
+A few that made it off the bench.
 
 ### [MCP UAsset Toolkit](https://github.com/ShadowNineX/MCP-UAsset-Toolkit)
 **A toolbox for Unreal's inner workings.** Inspect and work with Unreal assets through MCP, using UAssetAPI and CUE4Parse.<br />
@@ -89,15 +75,15 @@ A few things that made it off the sketchpad.
 
 ---
 
-## Still on the workbench
+## Still in motion
 
-<a href="https://github.com/ShadowNineLabs"><img align="right" width="160" src="assets/shadownine-labs.png" alt="ShadowNine Labs: a warm fox beneath a lantern, with twin tails forming an infinity loop" /></a>
+<a href="https://github.com/ShadowNineLabs"><img align="right" width="160" src="assets/shadownine-labs.png" alt="ShadowNine Labs" /></a>
 
-**[ShadowNine Labs](https://github.com/ShadowNineLabs)** is the wider workshop I'm building around my creations. A place for the ideas that need a little more room to grow.
+**[ShadowNine Labs](https://github.com/ShadowNineLabs)** is the wider workspace around those creations. A place for ideas that need more room than a single repo.
 
-**Emon** is my long-term personal agent ecosystem. Private for now, and slowly taking shape.
+**Emon** is my long-term personal agent ecosystem. Private for now, slowly taking shape.
 
-**[ShadowNine.dev](https://shadownine.dev)** is my own corner of the internet: projects, notes, music, and cozy experiments. [Peek at the source →](https://github.com/ShadowNineX/website)
+**[ShadowNine.dev](https://shadownine.dev)** is my own corner of the internet: projects, notes, music, and experiments. [Peek at the source →](https://github.com/ShadowNineX/website)
 
 <sub>Also taking shape: Clawfox and Chat++. There is always another sketch on the desk.</sub>
 
@@ -130,7 +116,7 @@ A .NET 11 desktop framework for C\#, HTML, Vite and interactive Razor using syst
 
 ## The flight log
 
-A snapshot of the public workshop, refreshed daily. Each repository counts once under its primary language.
+A snapshot of the public work, refreshed daily. Each repository counts once under its primary language.
 
 <picture>
   <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/flight-log-dark-compact.svg" />
@@ -144,26 +130,26 @@ A snapshot of the public workshop, refreshed daily. Each repository counts once 
 
 <br />
 
-A colorful toolbox for when an idea starts taking shape.
+The toolbox. Kept sharp.
 
-**🧡 Languages**<br/>
+**🖤 Languages**<br/>
 ![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white&style=flat-square) ![C#](https://img.shields.io/badge/C%23-512BD4?logo=csharp&logoColor=white&style=flat-square) ![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white&style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white&style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black&style=flat-square) ![Lua](https://img.shields.io/badge/Lua-2C2D72?logo=lua&logoColor=white&style=flat-square) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white&style=flat-square) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white&style=flat-square) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white&style=flat-square) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=flat-square)
 
-**🌿 Frameworks & Libraries**<br/>
-![Vue](https://img.shields.io/badge/Vue-4FC08D?logo=vuedotjs&logoColor=white&style=flat-square) ![Astro](https://img.shields.io/badge/Astro-FF5D01?logo=astro&logoColor=white&style=flat-square) ![.NET](https://img.shields.io/badge/.NET-512BD4?logo=dotnet&logoColor=white&style=flat-square) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?logo=tailwindcss&logoColor=white&style=flat-square) ![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white&style=flat-square) ![Discord.js](https://img.shields.io/badge/Discord.js-5865F2?logo=discord&logoColor=white&style=flat-square) ![Unreal Engine](https://img.shields.io/badge/Unreal%20Engine-0E1128?logo=unrealengine&logoColor=white&style=flat-square)
+**🖤 Frameworks & Libraries**<br/>
+![Vue](https://img.shields.io/badge/Vue-4FC08D?logo=vuedotjs&logoColor=white&style=flat-square) ![Astro](https://img.shields.io/badge/Astro-FF5D01?logo=astro&logoColor=white&style=flat-square) ![.NET](https://img.shields.io/badge/.NET-512BD4?logo=dotnet&logoColor=white&style=flat-square) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?logo=tailwindcss&logoColor=white&style=flat-square) ![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white&style=flat-square) ![Discord.js](https://img.shields.io/badge/Discord.js-5865F2?logo=discordjs&logoColor=white&style=flat-square) ![Unreal Engine](https://img.shields.io/badge/Unreal%20Engine-0E1128?logo=unrealengine&logoColor=white&style=flat-square)
 
-**🪄 Tools & Runtimes**<br/>
+**🖤 Tools & Runtimes**<br/>
 ![Bun](https://img.shields.io/badge/Bun-000000?logo=bun&logoColor=white&style=flat-square) ![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white&style=flat-square) ![CMake](https://img.shields.io/badge/CMake-064F8C?logo=cmake&logoColor=white&style=flat-square)
 
 </details>
 
-## The workshop radio
+## The radio
 
-A little music for late-night tinkering. Headphones on, world down.
+Late-night tinkering needs a soundtrack. Headphones on, world down.
 
 <div align="center">
 
-[![What ShadowNine is listening to on Spotify](https://spotify-github-profile.kittinanx.com/api/view?uid=31wl2m3aqxcky555yhqi7epzau7u&cover_image=true&theme=novatorem&show_offline=false&background_color=211e2b&interchange=false&profanity=false&hide_remaster=false&bar_color=ffc65b&bar_color_cover=false)](https://open.spotify.com/user/31wl2m3aqxcky555yhqi7epzau7u)
+[![What ShadowNine is listening to on Spotify](https://spotify-github-profile.kittinanx.com/api/view?uid=31wl2m3aqxcky555yhqi7epzau7u&cover_image=true&theme=novatorem&show_offline=false&background_color=0e0a0f&interchange=false&profanity=false&hide_remaster=false&bar_color=e11d48&bar_color_cover=false)](https://open.spotify.com/user/31wl2m3aqxcky555yhqi7epzau7u)
 
 [![ShadowNine's recently played music](https://lastfm-recently-played.vercel.app/api?user=ShadowNineX&header_style=normal_stats&footer_style=wave&maxage=60&loved=true)](https://www.last.fm/user/ShadowNineX)
 
@@ -175,18 +161,18 @@ A little music for late-night tinkering. Headphones on, world down.
 
 <div align="center">
 
-## A fox. A hedgehog. A lot of ideas.
+## A fox. A hedgehog. One room.
 
 <img src="assets/shadownine_shadorux.png" width="760" alt="ShadowNine and Shadorux: Tails and Shadow, brothers" />
 
-**Every good workshop has room for a friend.**<br />
-My Tails energy, his Shadow energy. Somehow, the machines survive.
+**Some things are better with two.**<br />
+My Tails energy, his Shadow edge. Between us, the machines survive.
 
 [**Visit Shadorux's GitHub**](https://github.com/Shadorux) &nbsp; · &nbsp; [Shadorux.dev](https://shadorux.dev/)
 
 </div>
 
-## Little steps, long trails
+## The trail
 
 Even the big ideas start with one small thing that works.
 
@@ -210,16 +196,16 @@ Even the big ideas start with one small thing that works.
 
 <div align="center">
 
-### Keep your curiosity. See where it takes you.
+### Speed is a given. Control is the point.
 
-*“The best way to predict the future is to build it yourself.”*<br />
-— ShadowNine
+*“Even if my memories are not real, I'm still me.”*<br />
+— Shadow
 
-Thanks for stopping by my little workshop.<br />
-**Take care, be kind, and build something that feels like you.** :]
+Come in, look around, take what's useful.<br />
+**Build the thing. Make it hold.**
 
 [**The workshop continues at ShadowNine.dev →**](https://shadownine.dev)
 
-<img width="1200" alt="A cozy inventor's workshop with robots, sketches, plants, and warm lights beneath a starry twilight sky" src="assets/warm-workshop-footer.jpg" />
+<img width="1200" alt="Shadow, red eyes in the dark" src="assets/shadow-footer.svg" />
 
 </div>

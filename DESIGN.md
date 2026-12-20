@@ -2,16 +2,16 @@
 name: ShadowNine's workshop
 description: A little workshop for good ideas.
 colors:
-  twilight: '#211e2b'
-  warm-paper: '#fff3d9'
-  light-ink: '#42323f'
-  dark-ink: '#fff5df'
-  dark-honey: '#ffc65b'
-  light-honey: '#a35720'
-  dark-orange: '#ef9866'
-  light-orange: '#cf673e'
-  dark-mint: '#a8ccbd'
-  light-mint: '#497765'
+  twilight: '#0e0a0f'
+  warm-paper: '#fff0f2'
+  light-ink: '#2a1118'
+  dark-ink: '#f6e9ec'
+  dark-honey: '#e11d48'
+  light-honey: '#a8123b'
+  dark-orange: '#ff6b81'
+  light-orange: '#c93a52'
+  dark-mint: '#8b93a6'
+  light-mint: '#5a6474'
 typography:
   header:
     fontFamily: 'Trebuchet MS, Verdana, sans-serif'

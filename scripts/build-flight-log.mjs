@@ -20,8 +20,8 @@ const xml = value => String(value).replace(/[&<>"']/g, char => ({
 
 export function renderFlightLog(summary, { dark = false, compact = false } = {}) {
   const palette = dark
-    ? { bg: '#211e2b', ink: '#fff5df', muted: '#d9cbb5', honey: '#ffc65b', orange: '#ef9866', line: '#514557', mint: '#a8ccbd' }
-    : { bg: '#fff3d9', ink: '#42323f', muted: '#705449', honey: '#a35720', orange: '#cf673e', line: '#dfc9a6', mint: '#497765' };
+    ? { bg: '#0e0a0f', ink: '#f6e9ec', muted: '#b9a3ab', honey: '#e11d48', orange: '#ff6b81', line: '#3a1f2a', mint: '#8b93a6' }
+    : { bg: '#fff0f2', ink: '#2a1118', muted: '#7a4a55', honey: '#a8123b', orange: '#c93a52', line: '#e6c6cd', mint: '#5a6474' };
   const width = compact ? 480 : 1000;
   const rows = summary.languages.slice(0, 5);
   const remaining = summary.languages.slice(5).reduce((sum, [, count]) => sum + count, 0);

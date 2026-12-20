@@ -6,8 +6,8 @@ await mkdir(output, { recursive: true });
 for (const dark of [false, true]) {
   for (const compact of [false, true]) {
     const palette = dark
-      ? { bg: '#211e2b', ink: '#fff5df', muted: '#d9cbb5', honey: '#ffc65b', orange: '#ef9866', line: '#514557', mint: '#a8ccbd' }
-      : { bg: '#fff3d9', ink: '#42323f', muted: '#705449', honey: '#a35720', orange: '#cf673e', line: '#dfc9a6', mint: '#497765' };
+      ? { bg: '#0e0a0f', ink: '#f6e9ec', muted: '#b9a3ab', honey: '#e11d48', orange: '#ff6b81', line: '#3a1f2a', mint: '#8b93a6' }
+      : { bg: '#fff0f2', ink: '#2a1118', muted: '#7a4a55', honey: '#a8123b', orange: '#c93a52', line: '#e6c6cd', mint: '#5a6474' };
     const w = compact ? 600 : 1200;
     const h = compact ? 420 : 360;
     const trails = compact ? 'translate(390 291) scale(.55)' : 'translate(964 163)';

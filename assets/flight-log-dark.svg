@@ -1,53 +1,53 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440" role="img" aria-labelledby="title desc">
   <title id="title">ShadowNine's flight log — 22 public projects</title>
   <desc id="desc">Primary languages by repository count. TypeScript: 7; C#: 3; C++: 3; CSS: 2; Rust: 2; AngelScript: 1; JavaScript: 1; Kotlin: 1; Python: 1; Vue: 1. Excludes forks, archived or disabled repositories, and the profile repository.</desc>
-  <rect width="1000" height="440" rx="22" fill="#211e2b"/>
+  <rect width="1000" height="440" rx="22" fill="#0e0a0f"/>
   <g font-family="Trebuchet MS, Verdana, sans-serif">
-    <text x="40" y="57" font-size="30" font-weight="700" fill="#fff5df">The flight log</text>
-    <text x="40" y="168" font-size="86" font-weight="700" fill="#ffc65b">22</text>
-    <text x="40" y="206" font-size="25" fill="#fff5df">public projects</text>
+    <text x="40" y="57" font-size="30" font-weight="700" fill="#f6e9ec">The flight log</text>
+    <text x="40" y="168" font-size="86" font-weight="700" fill="#e11d48">22</text>
+    <text x="40" y="206" font-size="25" fill="#f6e9ec">public projects</text>
     <g>
       <title>TypeScript: 7 repositories</title>
-      <text x="370" y="94" font-size="21" fill="#fff5df">TypeScript</text>
-      <text x="960" y="94" text-anchor="end" font-size="20" fill="#d9cbb5">7</text>
-      <rect x="370" y="105" width="590" height="7" rx="3.5" fill="#514557"/>
-      <rect x="370" y="105" width="590.0" height="7" rx="3.5" fill="#ffc65b"/>
+      <text x="370" y="94" font-size="21" fill="#f6e9ec">TypeScript</text>
+      <text x="960" y="94" text-anchor="end" font-size="20" fill="#b9a3ab">7</text>
+      <rect x="370" y="105" width="590" height="7" rx="3.5" fill="#3a1f2a"/>
+      <rect x="370" y="105" width="590.0" height="7" rx="3.5" fill="#e11d48"/>
     </g>
 <g>
       <title>C#: 3 repositories</title>
-      <text x="370" y="141" font-size="21" fill="#fff5df">C#</text>
-      <text x="960" y="141" text-anchor="end" font-size="20" fill="#d9cbb5">3</text>
-      <rect x="370" y="152" width="590" height="7" rx="3.5" fill="#514557"/>
-      <rect x="370" y="152" width="252.9" height="7" rx="3.5" fill="#ef9866"/>
+      <text x="370" y="141" font-size="21" fill="#f6e9ec">C#</text>
+      <text x="960" y="141" text-anchor="end" font-size="20" fill="#b9a3ab">3</text>
+      <rect x="370" y="152" width="590" height="7" rx="3.5" fill="#3a1f2a"/>
+      <rect x="370" y="152" width="252.9" height="7" rx="3.5" fill="#ff6b81"/>
     </g>
 <g>
       <title>C++: 3 repositories</title>
-      <text x="370" y="188" font-size="21" fill="#fff5df">C++</text>
-      <text x="960" y="188" text-anchor="end" font-size="20" fill="#d9cbb5">3</text>
-      <rect x="370" y="199" width="590" height="7" rx="3.5" fill="#514557"/>
-      <rect x="370" y="199" width="252.9" height="7" rx="3.5" fill="#a8ccbd"/>
+      <text x="370" y="188" font-size="21" fill="#f6e9ec">C++</text>
+      <text x="960" y="188" text-anchor="end" font-size="20" fill="#b9a3ab">3</text>
+      <rect x="370" y="199" width="590" height="7" rx="3.5" fill="#3a1f2a"/>
+      <rect x="370" y="199" width="252.9" height="7" rx="3.5" fill="#8b93a6"/>
     </g>
 <g>
       <title>CSS: 2 repositories</title>
-      <text x="370" y="235" font-size="21" fill="#fff5df">CSS</text>
-      <text x="960" y="235" text-anchor="end" font-size="20" fill="#d9cbb5">2</text>
-      <rect x="370" y="246" width="590" height="7" rx="3.5" fill="#514557"/>
-      <rect x="370" y="246" width="168.6" height="7" rx="3.5" fill="#ffc65b"/>
+      <text x="370" y="235" font-size="21" fill="#f6e9ec">CSS</text>
+      <text x="960" y="235" text-anchor="end" font-size="20" fill="#b9a3ab">2</text>
+      <rect x="370" y="246" width="590" height="7" rx="3.5" fill="#3a1f2a"/>
+      <rect x="370" y="246" width="168.6" height="7" rx="3.5" fill="#e11d48"/>
     </g>
 <g>
       <title>Rust: 2 repositories</title>
-      <text x="370" y="282" font-size="21" fill="#fff5df">Rust</text>
-      <text x="960" y="282" text-anchor="end" font-size="20" fill="#d9cbb5">2</text>
-      <rect x="370" y="293" width="590" height="7" rx="3.5" fill="#514557"/>
-      <rect x="370" y="293" width="168.6" height="7" rx="3.5" fill="#ef9866"/>
+      <text x="370" y="282" font-size="21" fill="#f6e9ec">Rust</text>
+      <text x="960" y="282" text-anchor="end" font-size="20" fill="#b9a3ab">2</text>
+      <rect x="370" y="293" width="590" height="7" rx="3.5" fill="#3a1f2a"/>
+      <rect x="370" y="293" width="168.6" height="7" rx="3.5" fill="#ff6b81"/>
     </g>
 <g>
       <title>Other languages: 5 repositories</title>
-      <text x="370" y="329" font-size="21" fill="#fff5df">Other languages</text>
-      <text x="960" y="329" text-anchor="end" font-size="20" fill="#d9cbb5">5</text>
-      <rect x="370" y="340" width="590" height="7" rx="3.5" fill="#514557"/>
-      <rect x="370" y="340" width="421.4" height="7" rx="3.5" fill="#a8ccbd"/>
+      <text x="370" y="329" font-size="21" fill="#f6e9ec">Other languages</text>
+      <text x="960" y="329" text-anchor="end" font-size="20" fill="#b9a3ab">5</text>
+      <rect x="370" y="340" width="590" height="7" rx="3.5" fill="#3a1f2a"/>
+      <rect x="370" y="340" width="421.4" height="7" rx="3.5" fill="#8b93a6"/>
     </g>
-    <text x="40" y="411" font-size="18" fill="#d9cbb5">Primary languages · public originals only</text>
+    <text x="40" y="411" font-size="18" fill="#b9a3ab">Primary languages · public originals only</text>
   </g>
 </svg>
