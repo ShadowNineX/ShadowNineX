@@ -25,12 +25,7 @@ I don't need the credit. I need it to work.
 
 ---
 
-<picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/hello-shadow-dark.svg" />
-  <source media="(max-width: 600px)" srcset="assets/hello-shadow-light.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hello-shadow-dark.svg" />
-  <img src="assets/hello-shadow-light.svg" width="1200" alt="ShadowNine — a workshop after dark, red trails on black." />
-</picture>
+<img src="assets/hello-banner.png" width="1200" alt="ShadowNine — The Ultimate Lifeform builds interfaces." />
 
 <img align="right" width="100" src="assets/shadow-footer.svg" alt="Shadow, red eyes in the dark" />
 
