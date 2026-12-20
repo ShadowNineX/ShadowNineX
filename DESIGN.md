@@ -44,12 +44,12 @@ The orbiting crimson ring is the main graphic gesture. Header corners have a 22-
 
 ## Components
 
-- Headers: four self-contained SVGs from `scripts/build-header.mjs`; a brief line reveal settles within four seconds and turns off under reduced motion.
+- Headers: the top banner is a self-contained SVG (`assets/shadownine-shadow.svg`); the hello banner (dark/light) and the footer are generated images.
 - Workbench: three public repositories with last-push dates and descriptions, using normal clickable text. The updater edits only its marked block.
-- Flight log: self-contained light/dark and compact SVGs, using the header palette and font stack. Shows eligible public project count and primary languages by repository count, with the five largest groups and an aggregated remainder. It shares the workbench's public-only filter and daily refresh; this is a cached snapshot, not a live status or lines-of-code measurement.
+- Chaos ledger: self-contained light/dark and compact SVGs, using the header palette and font stack. Shows eligible public project count and primary languages by repository count, with the five largest groups and an aggregated remainder. It shares the workbench's public-only filter and daily refresh; this is a cached snapshot, not a live status or lines-of-code measurement.
 - Toolbox and lemon drawer: native `details`/`summary`, keeping GitHub keyboard behavior.
 - Music: retained Spotify and Last.fm images plus direct listening links. Existing services own their internal appearance.
-- Contribution trail: warm light/dark palettes, generated into the `output` branch.
+- Contribution trail: crimson light/dark palettes, generated into the `output` branch.
 - Character art: generated Shadow banners, the Labs logo, brothers artwork, and the Shadow footer artwork. The copy is Shadow-voiced: quiet, sharp, confident, no Tails references.
 
 ## Do's and Don'ts

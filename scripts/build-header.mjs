@@ -13,7 +13,7 @@ for (const dark of [false, true]) {
     const trails = compact ? 'translate(390 291) scale(.55)' : 'translate(964 163)';
     const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-labelledby="title desc">
   <title id="title">ShadowNine — a little workshop for good ideas.</title>
-  <desc id="desc">A small fox and lantern in honey and twilight colors, with twin looping trails inspired by Tails. The decorative motion settles after four seconds.</desc>
+  <desc id="desc">A red banner with twin looping trails. The decorative motion settles after four seconds.</desc>
   <style>
     .ink { fill: ${palette.ink}; }
     .muted { fill: ${palette.muted}; }
