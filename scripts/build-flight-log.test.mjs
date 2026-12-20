@@ -35,6 +35,6 @@ test('all theme and size variants escape API text and contain bounded chart geom
     assert.match(svg, /&lt;script&gt;&amp;&quot;&apos;/);
     assert.ok(!/NaN|Infinity|undefined/.test(svg));
     assert.ok(svg.includes(`width="${compact ? 480 : 1000}"`));
-    assert.ok(svg.includes(dark ? '#211e2b' : '#fff3d9'));
+    assert.ok(svg.includes(dark ? '#0e0a0f' : '#fff0f2'));
   }
 });

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="t d">
+  <title id="t">ShadowNine</title>
+  <desc id="d">A black and red banner: the name ShadowNine in white, with a red horizon and sharp quills.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0709"/>
+      <stop offset="1" stop-color="#1b0609"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="1.05" r="0.8">
+      <stop offset="0" stop-color="#e11d48" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#e11d48" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="320" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="22" fill="url(#glow)"/>
+  <g stroke="#e11d48" stroke-opacity=".28" stroke-width="2">
+    <path d="M0 262L1200 152"/><path d="M0 292L1200 182"/><path d="M0 232L1200 122"/>
+  </g>
+  <g fill="#950f2f" opacity=".85">
+    <polygon points="0,320 34,236 86,320"/>
+    <polygon points="60,320 96,228 152,320"/>
+    <polygon points="1128,320 1190,240 1200,268 1200,320"/>
+  </g>
+  <text x="600" y="176" text-anchor="middle" font-family="Trebuchet MS, Verdana, sans-serif" font-weight="700" font-size="100" letter-spacing="12" fill="#f6e9ec">SHADOWNINE</text>
+  <text x="600" y="232" text-anchor="middle" font-family="Trebuchet MS, Verdana, sans-serif" font-size="24" letter-spacing="6" fill="#ff6b81">THE ULTIMATE LIFEFORM BUILDS INTERFACES</text>
+  <rect x="470" y="258" width="260" height="3" fill="#e11d48"/>
+</svg>

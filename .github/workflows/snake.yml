@@ -33,8 +33,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=#a35720&color_dots=#fff3d9,#f5d999,#e8b85e,#cf8738,#a35720
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#ffc65b&color_dots=#302c3b,#6b503d,#a77543,#d59e54,#ffc65b
+            dist/github-contribution-grid-snake.svg?color_snake=#a8123b&color_dots=#fff0f2,#ffd6dc,#ffa3b2,#d83c55,#a8123b
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#ff6b81&color_dots=#241017,#4a1520,#7e1226,#b21332,#e11d48
 
       # push the content of <build_dir> to a branch
       # the content will be available at https://raw.githubusercontent.com/<github_user>/<repository>/<target_branch>/<file> , or as github page
