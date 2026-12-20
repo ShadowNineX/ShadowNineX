@@ -175,8 +175,8 @@ Two hedgehogs, one room, zero apologies. Between us, the machines survive.
 Even the big ideas start with one small thing that works.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShadowNineX/ShadowNineX/refs/heads/output/github-contribution-grid-snake-dark.svg" />
-  <img width="1000" alt="An animated snake following ShadowNine's GitHub contribution trail" src="https://raw.githubusercontent.com/ShadowNineX/ShadowNineX/refs/heads/output/github-contribution-grid-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShadowNineX/ShadowNineX/refs/heads/output/github-contribution-grid-snake-dark.svg?v=2" />
+  <img width="1000" alt="An animated snake following ShadowNine's GitHub contribution trail" src="https://raw.githubusercontent.com/ShadowNineX/ShadowNineX/refs/heads/output/github-contribution-grid-snake.svg?v=2" />
 </picture>
 
 [Explore the rest of my contribution garden →](https://github.com/ShadowNineX?tab=overview)
