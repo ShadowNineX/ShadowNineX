@@ -1,7 +1,7 @@
 // Receives the same eligible public projects used by the workbench updater.
 // Counts repositories by their primary language, not lines of code or bytes.
 export function summarizeProjects(projects) {
-  if (!projects.length) throw new Error('No public projects returned; keeping the existing flight log.');
+  if (!projects.length) throw new Error('No public projects returned; keeping the existing chaos ledger.');
   const languages = new Map();
   for (const project of projects) {
     const language = typeof project.language === 'string' && project.language.trim()
@@ -45,12 +45,12 @@ export function renderFlightLog(summary, { dark = false, compact = false } = {})
   }).join('\n');
   const breakdown = summary.languages.map(([name, count]) => `${name}: ${count}`).join('; ');
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-labelledby="title desc">
-  <title id="title">ShadowNine's flight log — ${summary.total} public projects</title>
+  <title id="title">ShadowNine's chaos ledger — ${summary.total} public projects</title>
   <desc id="desc">Primary languages by repository count. ${xml(breakdown)}. Excludes forks, archived or disabled repositories, and the profile repository.</desc>
   <rect width="${width}" height="${height}" rx="22" fill="${palette.bg}"/>
   <g font-family="Trebuchet MS, Verdana, sans-serif">
     <rect x="${compact ? 28 : 40}" y="${compact ? 30 : 34}" width="${compact ? 36 : 40}" height="4" fill="${palette.honey}"/>
-    <text x="${compact ? 28 : 40}" y="${compact ? 60 : 64}" font-size="26" font-weight="700" letter-spacing="4" fill="${palette.ink}">THE FLIGHT LOG</text>
+    <text x="${compact ? 28 : 40}" y="${compact ? 60 : 64}" font-size="26" font-weight="700" letter-spacing="4" fill="${palette.ink}">CHAOS LEDGER</text>
     <line x1="${compact ? 28 : 40}" y1="${compact ? 74 : 78}" x2="${compact ? 452 : 330}" y2="${compact ? 74 : 78}" stroke="${palette.line}" stroke-width="1"/>
     <text x="${compact ? 28 : 40}" y="${compact ? 131 : 176}" font-size="${compact ? 58 : 86}" font-weight="700" fill="${palette.honey}">${summary.total}</text>
     <text x="${compact ? 115 : 40}" y="${compact ? 127 : 212}" font-size="${compact ? 22 : 25}" fill="${palette.ink}">public projects</text>

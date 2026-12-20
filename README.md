@@ -112,7 +112,7 @@ A .NET 11 desktop framework for C\#, HTML, Vite and interactive Razor using syst
 
 <!-- WORKBENCH:END -->
 
-## 🖤 The flight log
+## 🖤 The chaos ledger
 
 A snapshot of the public work, refreshed daily. Each repository counts once under its primary language.
 

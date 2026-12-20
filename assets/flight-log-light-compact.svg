@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="480" height="610" viewBox="0 0 480 610" role="img" aria-labelledby="title desc">
-  <title id="title">ShadowNine's flight log — 22 public projects</title>
+  <title id="title">ShadowNine's chaos ledger — 22 public projects</title>
   <desc id="desc">Primary languages by repository count. TypeScript: 7; C#: 3; C++: 3; CSS: 2; Rust: 2; Other languages: 5. Excludes forks, archived or disabled repositories, and the profile repository.</desc>
   <rect width="480" height="610" rx="22" fill="#fff0f2"/>
   <g font-family="Trebuchet MS, Verdana, sans-serif">
     <rect x="28" y="30" width="36" height="4" fill="#a8123b"/>
-    <text x="28" y="60" font-size="26" font-weight="700" letter-spacing="4" fill="#2a1118">THE FLIGHT LOG</text>
+    <text x="28" y="60" font-size="26" font-weight="700" letter-spacing="4" fill="#2a1118">CHAOS LEDGER</text>
     <line x1="28" y1="74" x2="452" y2="74" stroke="#e6c6cd" stroke-width="1"/>
     <text x="28" y="131" font-size="58" font-weight="700" fill="#a8123b">22</text>
     <text x="115" y="127" font-size="22" fill="#2a1118">public projects</text>
