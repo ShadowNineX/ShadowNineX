@@ -25,7 +25,10 @@ I don't need the credit. I need it to work.
 
 ---
 
-<img src="assets/hello-banner.png" width="1200" alt="ShadowNine — The Ultimate Lifeform builds interfaces." />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hello-banner.png" />
+  <img src="assets/hello-banner-light.png" width="1200" alt="ShadowNine — The Ultimate Lifeform builds interfaces." />
+</picture>
 
 <img align="right" width="140" src="assets/shadow-footer.png" alt="Shadow, red eyes in the dark" />
 
