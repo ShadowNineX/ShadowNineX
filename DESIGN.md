@@ -24,7 +24,7 @@ rounded:
 
 ## Overview
 
-A cold, sharp Shadow theme: crimson on black, few words, real technical work. ShadowNine is the public name. Keep the phrase “A little workshop for good ideas.” and the occasional `:]`.
+A cold, sharp Shadow theme: crimson on black, few words, real technical work. ShadowNine is the public name, and the line is “The Ultimate Lifeform builds interfaces.”
 
 ## Colors
 
@@ -32,15 +32,15 @@ Twilight and warm paper are the two SVG grounds. Honey carries the name and prim
 
 ## Typography
 
-The SVG header uses the local font stack above, at 100 viewBox units on desktop and 66 on compact layouts. Tagline text is 27 units. Native Markdown supplies all body text and accessible project links. Do not rely on external font loading inside an SVG image.
+The top banner SVG uses the local font stack above: 100 units for the name and 24 for the tagline, with letter-spacing. The hello banner and the footer are fixed-size raster images. Native Markdown supplies all body text and accessible project links.
 
 ## Layout
 
-One readable column with a centered opening: the new Shadow banner leads, followed by a short introduction and project/music navigation. The animated welcome SVG opens the workshop, then comes featured public work, growing ideas, the automatically refreshed workbench, chaos ledger, toolbox disclosure, music, the brothers artwork, contribution trail, lemon disclosure, and workshop close. Large graphics are spaced through the profile rather than stacked ahead of the introduction. The original Labs logo links to the organization; Emon stays plainly labeled private. Both SVG picture sets select compact assets at a viewport width of 600px, with dark-mode sources ordered before their light fallback.
+One readable column with a centered opening: the new Shadow banner leads, followed by a short introduction and project/music navigation. The animated welcome SVG opens the workshop, then comes featured public work, growing ideas, the automatically refreshed workbench, chaos ledger, toolbox disclosure, music, the brothers artwork, contribution trail, lemon disclosure, and workshop close. Large graphics are spaced through the profile rather than stacked ahead of the introduction. The original Labs logo links to the organization; Emon stays plainly labeled private. The chaos-ledger picture set selects compact assets at a viewport width of 600px, with dark-mode sources ordered before their light fallback. The hello banner is a dark/light raster pair with no compact variant.
 
 ## Shapes
 
-The orbiting crimson ring is the main graphic gesture. Header corners have a 22-unit radius. The Shadow banner and generated artwork are the house style.
+The orbiting crimson ring is the main graphic gesture. The top banner has 22-unit corners; the hello banner and footer are raster images. The Shadow banner and generated artwork are the house style.
 
 ## Components
 
