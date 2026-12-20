@@ -109,6 +109,11 @@ The three public projects with the most recent pushes.
 
 <!-- WORKBENCH:START -->
 
+**[website](https://github.com/ShadowNineX/website)**  
+<sub>Last push: 2026-12-20 · CSS</sub>
+
+A quiet Astro site for ShadowNine's projects, notes, and cozy web experiments.
+
 **[Molly](https://github.com/ShadowNineX/Molly)**  
 <sub>Last push: 2026-12-18 · C\#</sub>
 
@@ -118,11 +123,6 @@ A Windows mod manager for Deep Rock Galactic on Steam with mod.io browsing, mod 
 <sub>Last push: 2026-12-18 · C\#</sub>
 
 A .NET 11 desktop framework for C\#, HTML, Vite and interactive Razor using system webviews.
-
-**[Mintley](https://github.com/ShadowNineX/Mintley)**  
-<sub>Last push: 2026-12-14 · Rust</sub>
-
-A Rust operating system and simulator for the TRMNL X
 
 <sub>From my public repositories · refreshed daily · ordered by last push</sub>
 
