@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440" role="img" aria-labelledby="title desc">
-  <title id="title">ShadowNine's chaos ledger — 22 public projects</title>
-  <desc id="desc">Primary languages by repository count. TypeScript: 7; C#: 3; C++: 3; CSS: 2; Rust: 2; AngelScript: 1; JavaScript: 1; Kotlin: 1; Python: 1; Vue: 1. Excludes forks, archived or disabled repositories, and the profile repository.</desc>
+  <title id="title">ShadowNine's chaos ledger — 23 public projects</title>
+  <desc id="desc">Primary languages by repository count. TypeScript: 7; C#: 3; C++: 3; Rust: 3; CSS: 2; AngelScript: 1; JavaScript: 1; Kotlin: 1; Python: 1; Vue: 1. Excludes forks, archived or disabled repositories, and the profile repository.</desc>
   <rect width="1000" height="440" rx="22" fill="#fff0f2"/>
   <g font-family="Trebuchet MS, Verdana, sans-serif">
     <rect x="40" y="34" width="40" height="4" fill="#a8123b"/>
     <text x="40" y="64" font-size="26" font-weight="700" letter-spacing="4" fill="#2a1118">CHAOS LEDGER</text>
     <line x1="40" y1="78" x2="330" y2="78" stroke="#e6c6cd" stroke-width="1"/>
-    <text x="40" y="176" font-size="86" font-weight="700" fill="#a8123b">22</text>
+    <text x="40" y="176" font-size="86" font-weight="700" fill="#a8123b">23</text>
     <text x="40" y="212" font-size="25" fill="#2a1118">public projects</text>
     <g>
       <title>TypeScript: 7 repositories</title>
@@ -30,15 +30,15 @@
       <rect x="370" y="199" width="252.9" height="7" rx="3.5" fill="#5a6474"/>
     </g>
 <g>
-      <title>CSS: 2 repositories</title>
-      <text x="370" y="235" font-size="21" fill="#2a1118">CSS</text>
-      <text x="960" y="235" text-anchor="end" font-size="20" fill="#7a4a55">2</text>
+      <title>Rust: 3 repositories</title>
+      <text x="370" y="235" font-size="21" fill="#2a1118">Rust</text>
+      <text x="960" y="235" text-anchor="end" font-size="20" fill="#7a4a55">3</text>
       <rect x="370" y="246" width="590" height="7" rx="3.5" fill="#e6c6cd"/>
-      <rect x="370" y="246" width="168.6" height="7" rx="3.5" fill="#a8123b"/>
+      <rect x="370" y="246" width="252.9" height="7" rx="3.5" fill="#a8123b"/>
     </g>
 <g>
-      <title>Rust: 2 repositories</title>
-      <text x="370" y="282" font-size="21" fill="#2a1118">Rust</text>
+      <title>CSS: 2 repositories</title>
+      <text x="370" y="282" font-size="21" fill="#2a1118">CSS</text>
       <text x="960" y="282" text-anchor="end" font-size="20" fill="#7a4a55">2</text>
       <rect x="370" y="293" width="590" height="7" rx="3.5" fill="#e6c6cd"/>
       <rect x="370" y="293" width="168.6" height="7" rx="3.5" fill="#c93a52"/>
