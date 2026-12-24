@@ -93,20 +93,20 @@ The three public projects with the most recent pushes.
 
 <!-- WORKBENCH:START -->
 
-**[RunwayMP](https://github.com/ShadowNineX/RunwayMP)**  
-<sub>Last push: 2026-12-20 · Rust</sub>
+**[openclaw-spotify](https://github.com/ShadowNineX/openclaw-spotify)**  
+<sub>Last push: 2026-12-24 · TypeScript</sub>
 
-Experimental multiplayer mod for Neodash \(Unreal Engine 4.26.2\)
+Spotify integration plugin for OpenClaw with catalog search, playlist management, and playback controls
 
 **[Sharpite](https://github.com/ShadowNineX/Sharpite)**  
-<sub>Last push: 2026-12-20 · C\#</sub>
+<sub>Last push: 2026-12-24 · C\#</sub>
 
 A .NET 11 desktop framework for C\#, HTML, Vite and interactive Razor using system webviews.
 
-**[website](https://github.com/ShadowNineX/website)**  
-<sub>Last push: 2026-12-20 · CSS</sub>
+**[Molly](https://github.com/ShadowNineX/Molly)**  
+<sub>Last push: 2026-12-23 · C\#</sub>
 
-A quiet Astro site for ShadowNine's projects, notes, and cozy web experiments.
+A Windows mod manager for Deep Rock Galactic on Steam with mod.io browsing, mod profiles, and PAK/ZIP imports.
 
 <sub>From my public repositories · refreshed daily · ordered by last push</sub>
 
