@@ -1,0 +1,2 @@
+# The version in each filename is a hash of the exact published bytes.
+assets/journal/*.svg -text linguist-generated=true

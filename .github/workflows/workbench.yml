@@ -10,8 +10,8 @@ on:
       - README.md
       - scripts/update-workbench.mjs
       - scripts/update-workbench.test.mjs
-      - scripts/build-flight-log.mjs
-      - scripts/build-flight-log.test.mjs
+      - scripts/check-journal.mjs
+      - scripts/check-journal.test.mjs
       - .github/workflows/workbench.yml
 
 permissions:
@@ -34,18 +34,16 @@ jobs:
           node-version: '22'
       - name: Test the updater
         run: node --test scripts/*.test.mjs
-      - name: Refresh public projects
+      - name: Verify the website artwork and refresh the profile
         run: node scripts/update-workbench.mjs
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Save only when the workbench changes
         run: |
-          git add README.md assets/flight-log-*.svg
+          git add -- README.md assets/journal/
           if git diff --cached --quiet; then
-            echo "Workbench and flight log are already current."
+            echo "The profile is already current."
             exit 0
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'docs: refresh the public workbench and flight log'
+          git commit -m 'docs: refresh the Shadow journal'
           git push origin HEAD:main

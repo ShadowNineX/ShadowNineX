@@ -1,30 +1,30 @@
-# Maintaining the profile
+# Maintaining the GitHub journal
 
-Edit `README.md` normally. The block between `WORKBENCH:START` and `WORKBENCH:END` is generated; everything outside it is preserved. The same updater also generates the four `assets/flight-log-*.svg` files.
+The complete [published README](https://shadownine.dev/github/README.md) comes from the [ShadowNine.dev generator](https://github.com/ShadowNineX/website/tree/main/scripts/profile). Edit the website source for permanent changes. The next sync replaces manual edits to this README.
 
-## Automatic workbench
+## How updates work
 
-`.github/workflows/workbench.yml` runs daily at 06:23 UTC, on relevant pushes to `main`, or from **Actions → Refresh the workbench → Run workflow**. It uses the built-in `GITHUB_TOKEN`; no personal token, hosted stats service, package installation, or extra secret is needed.
+1. A website build pulls the public GitHub account and repository pages. It reads the latest illustrated Astro note, the site's Shadow palette and recent Last.fm metadata. It builds self-contained wide and compact SVGs, a closing print and the corresponding accessible Markdown. No viewer needs a token.
+2. The website refreshes project and music data at 05:35 UTC. Its presentation stays pinned to Shadow. The illustrated spreads and native links use one snapshot. Each print has a content hash in its filename. Each README commit includes the five corresponding files in `assets/journal/` so the website can serve them if a new container lacks that version.
+3. At 06:23 UTC the existing **Refresh the workbench** Action downloads the complete README and checks every website print. The updater verifies the expected links and image types, then compares each image's bytes with its content version. A failed check leaves the previous README intact. Unchanged content creates no commit. The same check runs on relevant pushes and manual dispatch.
+4. The weekly **Grow the contribution trail** Action owns the animated snake in the `output` branch. Its timing is independent of the daily project update.
 
-The updater reads the public `/users/ShadowNineX/repos` endpoint, excludes private, archived, disabled, forked, and profile repositories, and shows the three most recently pushed projects. Push dates describe repository activity, not necessarily commits authored by Nine. Repository descriptions are escaped as text. No private activity or commit messages are collected. Failed or empty API responses leave the previous content intact and fail the workflow.
+## Project totals
 
-Run locally with Node.js 22 or newer:
+The workbench lists the three most recently pushed public projects owned by the account. Forks, disabled or archived projects and this profile are excluded. The full index includes every eligible project. Push dates describe repository activity. The Chaos Ledger counts repositories by primary language, with the largest five groups displayed separately. The transcript includes every language. GitHub's total public repository count uses different criteria.
+
+## Verify or refresh locally
+
+Run from the profile checkout using Node.js 22 or newer.
 
 ```sh
 node --test scripts/*.test.mjs
 node scripts/update-workbench.mjs
+git diff -- README.md
 ```
 
-Local reads can run without authentication. An optional `GITHUB_TOKEN` environment variable raises the API rate limit. The script never logs it. No-op refreshes create no commits. A concurrent edit to `main` makes a normal push fail safely; rerun the workflow to refresh from the new version. Branch protection may require allowing the workflow to write or using a pull request instead. GitHub may delay scheduled runs and disables schedules after 60 days of inactivity in public repositories.
+The updater uses public HTTP requests. It has no package installation step. The Action commits only the README and its verified prints. A conflicting push fails normally. After a successful site deployment, use **Actions → Refresh the workbench → Run workflow** to sync early.
 
-The chaos ledger reuses the same API response and repository filter, but includes every eligible repository rather than only the newest three. Each repository is counted under its GitHub primary language (or `Unspecified`), so the bars describe project counts, not bytes or lines of code. The five largest language groups are shown individually, with any remainder combined as `Other languages`; the SVG description includes the full breakdown. No private or organization repository data is requested. Network/data validation happens before writes, and each changed file is replaced atomically. A failed workflow does not reach the commit step.
+The website takes the closing artwork from `assets/shadow-footer.png`. Keep that file in the profile repository. The uploaded Brothers replacement lives in the website at `src/assets/journal/brothers.png`. Legacy banners and flight logs are retained as historical artwork.
 
-## Visual assets
-
-The top banner is a self-contained SVG; the hello banner and the Shadow footer are generated images (dark and light variants for the hello banner). The chaos-ledger cards are SVG with light, dark, and compact variants and no external assets.
-
-The Spotify and Last.fm widgets are retained. The supplied Labs logo is included intact. The old activity-graph endpoint returned HTTP 402 during verification, so a direct contribution-history link replaces that broken image. External music widgets can be cached or temporarily unavailable; direct listening links remain usable. The contribution snake is generated weekly on the `output` branch, with colors matched to the profile.
-
-The generated Shadow banner opens the profile. The ShadowNine/Shadorux artwork keeps its own section with both of Shadorux's links. The chaos ledger has light/dark and compact variants with no animation or third-party stats endpoint. GitHub supplies the surrounding page styles; navigation, headings, and disclosures use native Markdown/HTML.
-
-Sources: [GitHub profile formatting](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/quickstart-for-writing-on-github), [scheduled workflows](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule), [snake palette options](https://github.com/Platane/snk#usage).
+For source details see [GitHub profile pictures and Markdown](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/quickstart-for-writing-on-github), [image caching](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/about-anonymized-urls#troubleshooting-issues-with-camo) and the [contribution snake](https://github.com/Platane/snk).

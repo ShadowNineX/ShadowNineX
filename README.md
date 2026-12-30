@@ -1,209 +1,61 @@
-<div align="center">
-
-<img src="assets/shadownine-shadow.svg" width="760" alt="ShadowNine — black and red banner" />
-
-# ♦️🖤 SHADOWNINE ❤️♦️
-
-### 🌹 The Ultimate Lifeform, web edition. 🦔
-
-I build developer tools, game experiments, and small corners of the web.<br />
-Then I take them apart to see whether they were lying to me.
-
-<p align="center"><a href="https://shadownine.dev"><b>shadownine.dev</b></a> &nbsp; · &nbsp; <a href="#things-that-got-out">♦️ Projects</a> &nbsp; · &nbsp; <a href="#the-radio">❤️ Radio</a> &nbsp; · &nbsp; <a href="https://shadorux.dev/">🦔 Shadorux</a> &nbsp; · &nbsp; <a href="https://github.com/Shadorux">🖤 GitHub</a></p>
-
-**🖤 Shadow · ♦️ Builder · 🌹 The Ultimate Lifeform**
-
-</div>
-
-<div align="center">
-
-Beneath the neon, the lights are cold. ❤️<br />
-Speed is a given. Control is the point. ♦️<br />
-I don't need the credit. I need it to work. 🖤
-
-</div>
-
----
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hello-banner.png" />
-  <img src="assets/hello-banner-light.png" width="1200" alt="ShadowNine — The Ultimate Lifeform builds interfaces." />
-</picture>
-
-<img align="right" width="140" src="assets/shadow-footer.png" alt="Shadow, red eyes in the dark" />
-
-## 🖤 Quiet on the outside
-
-I take things apart. I enjoy the mess, then I make it hold.<br />
-Fewer words, sharper edges, nothing shipped that falls apart under load. 🦔
-
-It might be tools for Unreal assets, a music integration, or a web server running inside Portal 2. I like useful things with a little personality, and experiments that make me think **“Okay, wait... what if?”** 🌹
-
-Come in. The workshop is quiet, it runs late, and there are at least three projects in pieces.
-
-<br clear="both" />
-
-## ♦️ Things that got out
-
-A few that made it off the bench.
-
-### 🖤 [MCP UAsset Toolkit](https://github.com/ShadowNineX/MCP-UAsset-Toolkit)
-**A toolbox for Unreal's inner workings.** Inspect and work with Unreal assets through MCP, using UAssetAPI and CUE4Parse.<br />
-<sub>C# · Unreal Engine · Model Context Protocol</sub>
-
-### 🌹 [wallpaper-engine](https://github.com/ShadowNineX/wallpaper-engine)
-**Give your desktop a little life.** TypeScript types, a Vite plugin, and runtime helpers for building Wallpaper Engine web wallpapers.<br />
-<sub>TypeScript · Vite · Wallpaper Engine</sub>
-
-### ❤️ [openclaw-spotify](https://github.com/ShadowNineX/openclaw-spotify)
-**Every workshop needs a soundtrack.** Spotify search, playlists, and playback controls for OpenClaw.<br />
-<sub>TypeScript · Spotify · OpenClaw</sub>
-
-### ♦️ [A web server. Inside Portal 2.](https://github.com/ShadowNineX/p2ce-hono-web-server)
-**The “what if?” got a little out of hand.** A Hono-style web server experiment in AngelScript for Portal 2: Community Edition.<br />
-<sub>AngelScript · Portal 2: Community Edition</sub>
-
-### 🦔 [ToSteamArtwork](https://github.com/ShadowNineX/ToSteamArtwork)
-**A proper fit for your profile.** Convert images, GIFs, and videos to Steam artwork dimensions.<br />
-<sub>TypeScript · Steam · Artwork tools</sub>
-
-**🖤 Also in the toolbox:** [Cheat Engine × MCP](https://github.com/CheatEngineNet/CheatEngine.Mcp) and [CheatEngine.SDK](https://github.com/CheatEngineNet/CheatEngine.SDK), part of **[C#eatEngine](https://github.com/CheatEngineNet)**.
-
-[**♦️ Browse all my repositories →**](https://github.com/ShadowNineX?tab=repositories)
-
----
-
-## 🦔 Still in motion
-
-<a href="https://github.com/ShadowNineLabs"><img align="right" width="160" src="assets/shadownine-labs.png" alt="ShadowNine Labs" /></a>
-
-**🖤 [ShadowNine Labs](https://github.com/ShadowNineLabs)** is the wider workspace around those creations. A place for ideas that need more room than a single repo.
-
-**🌹 Emon** is my long-term personal agent ecosystem. Private for now, slowly taking shape.
-
-**❤️ [ShadowNine.dev](https://shadownine.dev)** is my own corner of the internet: projects, notes, music, and experiments. [Peek at the source →](https://github.com/ShadowNineX/website)
-
-<sub>Also taking shape: Clawfox and Chat++. There is always another sketch on the desk.</sub>
-
-<br clear="both" />
-
-### ♦️ Fresh from the bench
-
-The three public projects with the most recent pushes.
-
-<!-- WORKBENCH:START -->
-
-**[RmlUiSharp](https://github.com/ShadowNineX/RmlUiSharp)**  
-<sub>Last push: 2026-12-30 · C\#</sub>
-
-Cross-platform C\# bindings for RmlUi 6.3 on .NET 11 and .NET 10, with a Rust bridge and optional rendering backends.
-
-**[Sharpite](https://github.com/ShadowNineX/Sharpite)**  
-<sub>Last push: 2026-12-29 · C\#</sub>
-
-A .NET 11 desktop framework for C\#, HTML, Vite and interactive Razor using system webviews.
-
-**[website](https://github.com/ShadowNineX/website)**  
-<sub>Last push: 2026-12-27 · CSS</sub>
-
-A quiet Astro site for ShadowNine's projects, notes, and cozy web experiments.
-
-<sub>From my public repositories · refreshed daily · ordered by last push</sub>
-
-<!-- WORKBENCH:END -->
-
-## 🖤 The chaos ledger
-
-A snapshot of the public work, refreshed daily. Each repository counts once under its primary language.
-
-<picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/flight-log-dark-compact.svg" />
-  <source media="(max-width: 600px)" srcset="assets/flight-log-light-compact.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="assets/flight-log-dark.svg" />
-  <img src="assets/flight-log-light.svg" width="1000" alt="ShadowNine's public project count and primary languages; excludes forks, archived repositories, and this profile" />
-</picture>
+<!-- Generated by the ShadowNine.dev journal. See docs/PROFILE.md. -->
+<p align="center"><a href="https://github.com/ShadowNineX/website">website</a> · <a href="https://github.com/ShadowNineX/RmlUiSharp">RmlUiSharp</a> · <a href="https://github.com/ShadowNineX/Sharpite">Sharpite</a></p>
 
 <details>
-<summary><b>🖤 Open the toolbox</b> — languages, frameworks, and the things I build with</summary>
+<summary>Text version (24 projects)</summary>
 
-<br />
-
-The toolbox. Kept sharp.
-
-**🖤 Languages**<br/>
-![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white&style=flat-square) ![C#](https://img.shields.io/badge/C%23-512BD4?logo=csharp&logoColor=white&style=flat-square) ![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white&style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white&style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black&style=flat-square) ![Lua](https://img.shields.io/badge/Lua-2C2D72?logo=lua&logoColor=white&style=flat-square) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white&style=flat-square) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white&style=flat-square) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white&style=flat-square) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=flat-square)
-
-**🌹 Frameworks & Libraries**<br/>
-![Vue](https://img.shields.io/badge/Vue-4FC08D?logo=vuedotjs&logoColor=white&style=flat-square) ![Astro](https://img.shields.io/badge/Astro-FF5D01?logo=astro&logoColor=white&style=flat-square) ![.NET](https://img.shields.io/badge/.NET-512BD4?logo=dotnet&logoColor=white&style=flat-square) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?logo=tailwindcss&logoColor=white&style=flat-square) ![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white&style=flat-square) ![Discord.js](https://img.shields.io/badge/Discord.js-5865F2?logo=discordjs&logoColor=white&style=flat-square) ![Unreal Engine](https://img.shields.io/badge/Unreal%20Engine-0E1128?logo=unrealengine&logoColor=white&style=flat-square)
-
-**♦️ Tools & Runtimes**<br/>
-![Bun](https://img.shields.io/badge/Bun-000000?logo=bun&logoColor=white&style=flat-square) ![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white&style=flat-square) ![CMake](https://img.shields.io/badge/CMake-064F8C?logo=cmake&logoColor=white&style=flat-square)
-
+<p>ShadowNine. Hi, I’m Alex! I make developer tools, mod games and build little corners of the web. Shadow fan. 🖤❤️♦️</p>
+<p><a href="https://shadownine.dev/blog">Notes</a> · 27 Dec 2026<br><a href="https://shadownine.dev/blog/the-second-lookup">The Second Lookup</a></p>
+<p>Recently played<br><a href="https://www.last.fm/music/Rod+Stewart/_/Infatuation">Infatuation by Rod Stewart</a></p>
+<h3><a href="https://github.com/ShadowNineX?tab=repositories">Public projects</a></h3>
+<p>12 stars across 24 public projects. Each project counts once under its primary language.</p>
+<p>TypeScript 8, C# 4, C++ 3, Rust 3, AngelScript 1, CSS 1, JavaScript 1, Kotlin 1, Python 1, Vue 1.</p>
+<ul>
+  <li><a href="https://github.com/ShadowNineX/website">website</a> · TypeScript · 30 Dec 2026 · A quiet Astro site for ShadowNine&#39;s projects, notes, and cozy web experiments.</li>
+  <li><a href="https://github.com/ShadowNineX/RmlUiSharp">RmlUiSharp</a> · C# · 30 Dec 2026 · Cross-platform C# bindings for RmlUi 6.3 on .NET 11 and .NET 10, with a Rust bridge and optional rendering backends.</li>
+  <li><a href="https://github.com/ShadowNineX/Sharpite">Sharpite</a> · C# · 29 Dec 2026 · A .NET 11 desktop framework for C#, HTML, Vite and interactive Razor using system webviews.</li>
+  <li><a href="https://github.com/ShadowNineX/Molly">Molly</a> · C# · 27 Dec 2026 · A Windows mod manager for Deep Rock Galactic on Steam with mod.io browsing, mod profiles, and PAK/ZIP imports.</li>
+  <li><a href="https://github.com/ShadowNineX/Mintley">Mintley</a> · Rust · 25 Dec 2026 · A Rust operating system and simulator for the TRMNL X</li>
+  <li><a href="https://github.com/ShadowNineX/openclaw-spotify">openclaw-spotify</a> · TypeScript · 24 Dec 2026 · Spotify integration plugin for OpenClaw with catalog search, playlist management, and playback controls</li>
+  <li><a href="https://github.com/ShadowNineX/RunwayMP">RunwayMP</a> · Rust · 20 Dec 2026 · Experimental multiplayer mod for Neodash (Unreal Engine 4.26.2)</li>
+  <li><a href="https://github.com/ShadowNineX/wallpaper-engine">wallpaper-engine</a> · TypeScript · 13 Dec 2026 · TypeScript types, Vite plugin, and runtime helpers for building Wallpaper Engine web wallpapers</li>
+  <li><a href="https://github.com/ShadowNineX/MCP-UAsset-Toolkit">MCP-UAsset-Toolkit</a> · C# · 13 Dec 2026 · Automate UE reverse engineering using UAsset API and CUE4Parse</li>
+  <li><a href="https://github.com/ShadowNineX/RunwayMusic">RunwayMusic</a> · Rust · 12 Dec 2026 · UE4SS mod for Neodash: lights, dome, eye boss, car and visualizer react to system audio in real time.</li>
+  <li><a href="https://github.com/ShadowNineX/Fletcher">Fletcher</a> · JavaScript · 26 Nov 2026</li>
+  <li><a href="https://github.com/ShadowNineX/vscode-eta">vscode-eta</a> · TypeScript · 4 Nov 2026 · VS Code language support for Eta templates with syntax highlighting, snippets, diagnostics, completions, hover docs, and TypeScript-powered template intelligence.</li>
+  <li><a href="https://github.com/ShadowNineX/skill-gardener">skill-gardener</a> · Python · 6 Sept 2026</li>
+  <li><a href="https://github.com/ShadowNineX/neodash-modding-guide">neodash-modding-guide</a> · CSS · 27 Aug 2026 · Community documentation for modding Neodash with UE4SS and Unreal Engine 4 Pak overrides.</li>
+  <li><a href="https://github.com/ShadowNineX/ToSteamArtwork">ToSteamArtwork</a> · TypeScript · 4 Aug 2026 · Convert any image, GIF, or video to Steam artwork dimensions</li>
+  <li><a href="https://github.com/ShadowNineX/scrobbletail">scrobbletail</a> · TypeScript · 28 Jul 2026 · A typed, runtime-validating TypeScript client for the Last.fm API.</li>
+  <li><a href="https://github.com/ShadowNineX/foxify">foxify</a> · TypeScript · 12 Jul 2026 · A modern TypeScript client for the Spotify Web API.</li>
+  <li><a href="https://github.com/ShadowNineX/Rising-World-KotlinRuntime">Rising-World-KotlinRuntime</a> · Kotlin · 6 Jul 2026 · Make Kotlin mods in Rising World (Unity)</li>
+  <li><a href="https://github.com/ShadowNineX/playlist-dumper">playlist-dumper</a> · TypeScript · 6 Jun 2026</li>
+  <li><a href="https://github.com/ShadowNineX/p2ce-hono-web-server">p2ce-hono-web-server</a> · AngelScript · 29 May 2026 · A Portal 2: Community Edition addon that runs a Hono-style web server framework and demo app inside AngelScript through the Source netcon bridge.</li>
+  <li><a href="https://github.com/ShadowNineX/Runway-Template">Runway-Template</a> · C++ · 7 Mar 2026 · Modding template for Neodash</li>
+  <li><a href="https://github.com/ShadowNineX/Runway-CXX-Headers">Runway-CXX-Headers</a> · C++ · 12 Feb 2026 · Dumped C++ headers of Neodash using UE4SS</li>
+  <li><a href="https://github.com/ShadowNineX/vue3-tailwind-shadcn-template">vue3-tailwind-shadcn-template</a> · Vue · 15 Sept 2025 · A template I use daily.</li>
+  <li><a href="https://github.com/ShadowNineX/LZMA-SDK">LZMA-SDK</a> · C++ · 2 Sept 2025</li>
+</ul>
 </details>
 
-## ❤️ The radio
+<p align="center"><picture>
+  <source media="(max-width: 649px), (min-width: 768px) and (max-width: 939px)" width="400" srcset="https://shadownine.dev/github/shadow-compact.48f2f9ef5fcaca6c71e3.svg">
+  <img width="880" src="https://shadownine.dev/github/shadow.b1d997b76b30b79a760c.svg" alt="ShadowNine. Hi, I’m Alex! I make developer tools, mod games and build little corners of the web. Recent projects: website, RmlUiSharp, Sharpite. Latest note: The Second Lookup. Recently played: Infatuation by Rod Stewart.">
+</picture></p>
 
-Late-night tinkering needs a soundtrack. Headphones on, world down. 🌹
+<p align="center"><a href="https://shadownine.dev">Workshop</a> · <a href="https://shadownine.dev/blog/the-second-lookup">Latest note</a> · <a href="https://shadownine.dev/linktree">Explore</a></p>
 
-<div align="center">
+<p align="center"><a href="https://open.spotify.com/user/31wl2m3aqxcky555yhqi7epzau7u">Spotify</a> · <a href="https://www.last.fm/user/ShadowNineX">Last.fm</a></p>
 
-[![What ShadowNine is listening to on Spotify](https://spotify-github-profile.kittinanx.com/api/view?uid=31wl2m3aqxcky555yhqi7epzau7u&cover_image=true&theme=novatorem&show_offline=false&background_color=0e0a0f&interchange=false&profanity=false&hide_remaster=false&bar_color=e11d48&bar_color_cover=false)](https://open.spotify.com/user/31wl2m3aqxcky555yhqi7epzau7u)
+<p align="center"><picture>
+  <source media="(max-width: 649px), (min-width: 768px) and (max-width: 939px)" width="400" srcset="https://shadownine.dev/github/ledger-compact.7074778d9d22c7b693a0.svg">
+  <img width="880" src="https://shadownine.dev/github/ledger.b137a2a6e423c3e88949.svg" alt="Chaos Ledger — 24 projects. TypeScript 8, C# 4, C++ 3, Rust 3, AngelScript 1, CSS 1, JavaScript 1, Kotlin 1, Python 1, Vue 1. Brothers — ShadowNine and Shadorux.">
+</picture></p>
 
-[![ShadowNine's recently played music](https://lastfm-recently-played.vercel.app/api?user=ShadowNineX&header_style=normal_stats&footer_style=wave&maxage=60&loved=true)](https://www.last.fm/user/ShadowNineX)
+<p align="center"><a href="https://github.com/Shadorux">Shadorux on GitHub</a> · <a href="https://shadorux.dev/">Shadorux.dev</a></p>
 
-[Spotify](https://open.spotify.com/user/31wl2m3aqxcky555yhqi7epzau7u) · [Last.fm](https://www.last.fm/user/ShadowNineX) · [My Spotify client](https://github.com/ShadowNineX/foxify) · [My Last.fm client](https://github.com/ShadowNineX/scrobbletail)
+<h2>The trail</h2>
 
-</div>
+<a href="https://github.com/ShadowNineX?tab=overview"><img width="100%" src="https://raw.githubusercontent.com/ShadowNineX/ShadowNineX/refs/heads/output/shadow-snake-dark.svg" alt="An animated snake following ShadowNine’s GitHub contributions"></a>
 
----
-
-<div align="center">
-
-## 🦔 Two hedgehogs. One room.
-
-<img src="assets/shadownine_shadorux.png" width="760" alt="ShadowNine and Shadorux, brothers" />
-
-**🖤 Some things are better with two.**<br />
-Two hedgehogs, one room, zero apologies. Between us, the machines survive.
-
-[**Visit Shadorux's GitHub**](https://github.com/Shadorux) &nbsp; · &nbsp; [Shadorux.dev](https://shadorux.dev/)
-
-</div>
-
-## 🌹 The trail
-
-Even the big ideas start with one small thing that works.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShadowNineX/ShadowNineX/refs/heads/output/shadow-snake-dark.svg" />
-  <img width="1000" alt="An animated snake following ShadowNine's GitHub contribution trail" src="https://raw.githubusercontent.com/ShadowNineX/ShadowNineX/refs/heads/output/shadow-snake.svg" />
-</picture>
-
-[Explore the rest of my contribution garden →](https://github.com/ShadowNineX?tab=overview)
-
-<details>
-<summary><b>Do not open the lemon drawer.</b> 🍋</summary>
-
-### Combustible wisdom
-
-> *When life gives you lemons, don’t make lemonade. Make life take the lemons back! Get mad! I don’t want your damn lemons, what the hell am I supposed to do with these? Demand to see life’s manager! Make life rue the day it thought it could give Shadow! Do you know who I am? I’m the man who’s gonna burn your house down! With the lemons! I’m gonna get my engineers to invent a combustible lemon that burns your house down!*
-
-</details>
-
----
-
-<div align="center">
-
-### 🖤 Speed is a given. Control is the point. ♦️
-
-*“Even if my memories are not real, I'm still me.”*<br />
-— Shadow 🦔
-
-Come in, look around, take what's useful.<br />
-**Build the thing. Make it hold.** 🌹
-
-[**The workshop continues at ShadowNine.dev →**](https://shadownine.dev)
-
-<img width="1200" alt="Shadow, red eyes in the dark" src="assets/shadow-footer.png" />
-
-</div>
+<a href="https://shadownine.dev/"><img width="100%" src="https://shadownine.dev/github/closing.051e8a9e49076a4bbcc8.svg" alt="Shadow in a red orbit. Back to the workshop."></a>
