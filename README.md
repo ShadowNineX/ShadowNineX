@@ -93,15 +93,15 @@ The three public projects with the most recent pushes.
 
 <!-- WORKBENCH:START -->
 
+**[RmlUiSharp](https://github.com/ShadowNineX/RmlUiSharp)**  
+<sub>Last push: 2026-12-30 · C\#</sub>
+
+Cross-platform C\# bindings for RmlUi 6.3 on .NET 11 and .NET 10, with a Rust bridge and optional rendering backends.
+
 **[Sharpite](https://github.com/ShadowNineX/Sharpite)**  
 <sub>Last push: 2026-12-29 · C\#</sub>
 
 A .NET 11 desktop framework for C\#, HTML, Vite and interactive Razor using system webviews.
-
-**[RmlUiSharp](https://github.com/ShadowNineX/RmlUiSharp)**  
-<sub>Last push: 2026-12-29 · C\#</sub>
-
-Cross-platform C\# bindings for RmlUi 6.3 on .NET 11 and .NET 10, with a Rust bridge and optional rendering backends.
 
 **[website](https://github.com/ShadowNineX/website)**  
 <sub>Last push: 2026-12-27 · CSS</sub>
