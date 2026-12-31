@@ -6,7 +6,7 @@
 
 <p>ShadowNine. Hi, I’m Alex! I make developer tools, mod games and build little corners of the web. Shadow fan. 🖤❤️♦️</p>
 <p><a href="https://shadownine.dev/blog">Notes</a> · 27 Dec 2026<br><a href="https://shadownine.dev/blog/the-second-lookup">The Second Lookup</a></p>
-<p>Recently played<br><a href="https://www.last.fm/music/Rod+Stewart/_/Infatuation">Infatuation by Rod Stewart</a></p>
+<p>Recently played<br><a href="https://www.last.fm/music/Justice/_/Pusher+(feat.+Gesaffelstein)">Pusher (feat. Gesaffelstein) by Justice</a></p>
 <h3><a href="https://github.com/ShadowNineX?tab=repositories">Public projects</a></h3>
 <p>12 stars across 24 public projects. Each project counts once under its primary language.</p>
 <p>TypeScript 8, C# 4, C++ 3, Rust 3, AngelScript 1, CSS 1, JavaScript 1, Kotlin 1, Python 1, Vue 1.</p>
@@ -39,8 +39,8 @@
 </details>
 
 <p align="center"><picture>
-  <source media="(max-width: 649px), (min-width: 768px) and (max-width: 939px)" width="400" srcset="https://shadownine.dev/github/shadow-compact.48f2f9ef5fcaca6c71e3.svg">
-  <img width="880" src="https://shadownine.dev/github/shadow.b1d997b76b30b79a760c.svg" alt="ShadowNine. Hi, I’m Alex! I make developer tools, mod games and build little corners of the web. Recent projects: website, RmlUiSharp, Sharpite. Latest note: The Second Lookup. Recently played: Infatuation by Rod Stewart.">
+  <source media="(max-width: 649px), (min-width: 768px) and (max-width: 939px)" width="400" srcset="https://shadownine.dev/github/shadow-compact.e9578dc051ab29b9ed8f.svg">
+  <img width="880" src="https://shadownine.dev/github/shadow.9069352f5c789239e841.svg" alt="ShadowNine. Hi, I’m Alex! I make developer tools, mod games and build little corners of the web. Recent projects: website, RmlUiSharp, Sharpite. Latest note: The Second Lookup. Recently played: Pusher (feat. Gesaffelstein) by Justice.">
 </picture></p>
 
 <p align="center"><a href="https://shadownine.dev">Workshop</a> · <a href="https://shadownine.dev/blog/the-second-lookup">Latest note</a> · <a href="https://shadownine.dev/linktree">Explore</a></p>
